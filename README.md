@@ -281,6 +281,8 @@
 
 ## <a name="app-projects"></a> App Projects
 
+* [Sol Next](https://github.com/chongyangzhang92-hub/Sol-Next) - Fast, token-efficient open-source Android AI agent built with Jetpack Compose, Material 3, Kotlin, and Rust 2024 (Apache-2.0; Android 10–16).
+
 - [Jetpack Compose Samples](https://github.com/android/compose-samples) (**+15.9K** ⭐) - Official repository with samples by Google
 - [sunflower](https://github.com/android/sunflower/tree/compose) (**+16.8K** ⭐) - Sample app by Google 
 - [Learn-Jetpack-Compose-By-Example](https://github.com/vinaygaba/Learn-Jetpack-Compose-By-Example) (**+2.9K** ⭐)
