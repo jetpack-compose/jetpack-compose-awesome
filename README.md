@@ -310,6 +310,7 @@
 ## Android TV
 
 - 🆕[](#28-05-23) [ComposeTv](https://github.com/UmairKhalid786/ComposeTv) - Android TV built using Jetpack Compose TV APIs
+- [Tuvora](https://github.com/paradox-kush/TuvoraTV) - Open-source IPTV player for Android TV and Fire TV built with Compose for TV: live TV with an EPG guide, catch-up, movies and series.
 
 ## Multiplatform
 
