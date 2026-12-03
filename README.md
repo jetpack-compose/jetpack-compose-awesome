@@ -46,7 +46,7 @@
 * [Android Basics with Compose Course](https://developer.android.com/courses/android-basics-compose/course)
 * [Compose performance Doc](https://developer.android.com/jetpack/compose/performance)
 * [Jetpack Compose Component List](https://www.composables.com/components) – List of all components you can use in Jetpack Compose
-
+* [Jetpack Compose Performance & Recomposition Cheat Sheet](https://github.com/yogirana5557/android-digital-products/tree/main/compose-performance-cheatsheet) - Free quick-reference guide covering deferred state reads (`graphicsLayer`, lambda modifiers), `derivedStateOf`, compiler stability reports, and `LazyColumn` optimization
  
 ## Tools
 * [recompose](https://github.com/pocmo/recompose) -  A tool for converting Android layouts in XML to Kotlin code using Jetpack Compose. 
