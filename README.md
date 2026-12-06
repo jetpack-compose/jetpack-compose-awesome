@@ -306,6 +306,7 @@
 - [ComposeCookbook](https://github.com/SimformSolutionsPvtLtd/SSComposeCookBook) (**+139** ⭐) - A Collection of major Jetpack compose UI components which are commonly used.
 - [CoinWatch](https://github.com/shorthouse/CoinWatch) (**29** ⭐) - Delightful cryptocurrency app providing real-time coin prices, price histories, and market data
 - [OneBox](https://github.com/wangzhishou/OneBox) (**+490** ⭐) - A free AI agent & toolbox for Android: a built-in agent drives 90+ in-app tools, plus image, document & productivity utilities. Published on Google Play & F-Droid
+- [Obsidian Theater](https://github.com/yet1111/obsidian-theater) - A pure native Android AI interactive fiction & SillyTavern V2/V3 card reader built with Jetpack Compose, Material 3, and Haze liquid-glass UI, featuring a local Lorebook engine, tri-protocol BYOK, and hardware-encrypted offline Room vault (GPL-3.0).
 
 ## Android TV
 
