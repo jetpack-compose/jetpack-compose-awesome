@@ -165,6 +165,7 @@
 - [Jetpack Compose Interop Part 2](https://proandroiddev.com/jetpack-compose-interop-part-2-using-compose-in-traditional-android-views-and-layouts-with-a3c50fc2eaa5)
 - [Jetpack Compose View & Android View Comparison](https://medium.com/mobile-app-development-publication/jetpack-compose-view-android-view-comparison-52005ac64b8c)
 - [Adopting Jetpack Compose with Interop API](https://blog.yudiz.com/adopting-jetpack-compose-with-interop-api/)
+- [Loop video in Jetpack Compose with Media3 ExoPlayer](https://setskit.com/guides/exercise-videos-android-compose) - PlayerView inside AndroidView, lifecycle, one player per LazyColumn and preloading.
 
 ### Migration
 - [Getting our apps ready for Jetpack Compose](https://joebirch.co/android/getting-our-apps-ready-for-jetpack-compose)
