@@ -307,6 +307,10 @@
 - [CoinWatch](https://github.com/shorthouse/CoinWatch) (**29** ⭐) - Delightful cryptocurrency app providing real-time coin prices, price histories, and market data
 - [OneBox](https://github.com/wangzhishou/OneBox) (**+490** ⭐) - A free AI agent & toolbox for Android: a built-in agent drives 90+ in-app tools, plus image, document & productivity utilities. Published on Google Play & F-Droid
 
+- [Nokshi Keyboard](https://github.com/saha-likhon/Nokshi-Keyboard) - A free, ad-free Bengali keyboard for Android, with a Compose and Material 3 settings app, glide typing, GIFs and voice typing.
+- [Nabbo](https://github.com/saha-likhon/Nabbo) - A free video and audio downloader built with Jetpack Compose and Material You dynamic colour.
+- [VEXON MUSIC](https://github.com/saha-likhon/VEXON-MUSIC) - An offline music player built with Jetpack Compose and Material 3, with playlists, an equalizer and lyrics.
+
 ## Android TV
 
 - 🆕[](#28-05-23) [ComposeTv](https://github.com/UmairKhalid786/ComposeTv) - Android TV built using Jetpack Compose TV APIs
