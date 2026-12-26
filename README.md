@@ -306,6 +306,7 @@
 - [ComposeCookbook](https://github.com/SimformSolutionsPvtLtd/SSComposeCookBook) (**+139** ⭐) - A Collection of major Jetpack compose UI components which are commonly used.
 - [CoinWatch](https://github.com/shorthouse/CoinWatch) (**29** ⭐) - Delightful cryptocurrency app providing real-time coin prices, price histories, and market data
 - [OneBox](https://github.com/wangzhishou/OneBox) (**+490** ⭐) - A free AI agent & toolbox for Android: a built-in agent drives 90+ in-app tools, plus image, document & productivity utilities. Published on Google Play & F-Droid
+- [Veloce](https://github.com/frank-vpl/Veloce) (**+116** ⭐) - A fast, modern open-source VPN client for Android built with Kotlin and Jetpack Compose, powered by the Hiddify (x-ray, sing-box), Aether (WARP), Psiphon and Tor cores, with Persian, Chinese and Russian UI.
 
 ## Android TV
 
