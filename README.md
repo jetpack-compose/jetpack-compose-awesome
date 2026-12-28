@@ -54,6 +54,7 @@
 * [Shot](https://github.com/Karumi/Shot) - Jetpack Compose screenshot testing tool
 * [Radiography](https://developer.squareup.com/blog/introducing-radiography) - UI structure printer
 * [Showkase](https://github.com/airbnb/Showkase) - Helps you organize, discover, search and visualize Jetpack Compose UI elements
+* [TapLint](https://github.com/Piedmont-Ridge-Labs/TapLint) - Open-source Android accessibility CLI and GitHub Action built on Google ATF with dual-pass font-scale checks, SARIF output, and annotated screenshots.
 * [Jetpack Compose Twitter Bot](https://twitter.com/ComposeBot) - A Twitter Bot to get all updates about Jetpack Compose in your feed
 
 ## Articles
