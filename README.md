@@ -54,6 +54,7 @@
 * [Shot](https://github.com/Karumi/Shot) - Jetpack Compose screenshot testing tool
 * [Radiography](https://developer.squareup.com/blog/introducing-radiography) - UI structure printer
 * [Showkase](https://github.com/airbnb/Showkase) - Helps you organize, discover, search and visualize Jetpack Compose UI elements
+* [TapLint](https://github.com/Piedmont-Ridge-Labs/TapLint) - Open-source (Apache-2.0) Android accessibility CLI and GitHub Action that performs bounded crawls of APKs on an API 34/35 emulator using Google ATF at 1.0x and 2.0x font scale, outputting HTML reports, SARIF, and annotated screenshots. Default-on anonymous telemetry sends command, version, OS, CI flag, and status (opt out with `--no-telemetry`, `DO_NOT_TRACK=1`, or `TAPLINT_NO_TELEMETRY=1`). Automated checks cover machine-testable issues only and do not replace manual TalkBack testing.
 * [Jetpack Compose Twitter Bot](https://twitter.com/ComposeBot) - A Twitter Bot to get all updates about Jetpack Compose in your feed
 
 ## Articles
