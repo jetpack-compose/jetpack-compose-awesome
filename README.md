@@ -55,6 +55,7 @@
 * [Radiography](https://developer.squareup.com/blog/introducing-radiography) - UI structure printer
 * [Showkase](https://github.com/airbnb/Showkase) - Helps you organize, discover, search and visualize Jetpack Compose UI elements
 * [Jetpack Compose Twitter Bot](https://twitter.com/ComposeBot) - A Twitter Bot to get all updates about Jetpack Compose in your feed
+* [CodingBubble SVG to Compose](https://codingbubble.com/svg-to-compose-imagevector) - Free online tool that converts SVG icons to Jetpack Compose ImageVector Kotlin code, with live preview and conversion warnings. No signup.
 
 ## Articles
 
